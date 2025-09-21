@@ -1,0 +1,26 @@
+# Build artifacts
+*.o
+*.so
+*.dll
+*.a
+*.lib
+*.out
+*.exe
+*.pdb
+*.obj
+
+# Binaries
+isos_loader
+tools/a.out
+library.so
+library.so.enc
+
+# Build dirs
+build/
+dist/
+artifacts/
+
+# IDEs
+.vscode/
+.idea/
+.DS_Store
